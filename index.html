@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Dot Portrait</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Little Universe</h1>
+        <p>Every picture has a story.</p>
+
+        <div class="photo-container">
+            <canvas id="canvas"></canvas>
+        </div>
+
+        <div class="controls">
+            <button id="effectButton">✨ Restart Animation</button>
+            <label class="upload-btn">
+                📁 Change Photo
+                <input type="file" id="imageUpload" accept="image/*" hidden>
+            </label>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
